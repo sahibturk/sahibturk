@@ -1,12 +1,12 @@
-# Mohd Sahib Raza
+![Mohd Sahib Raza • Data Analyst • Healthcare, Finance and Operations](garden-header.svg)
 
-**Data Analyst · Python, SQL & Excel · Applied Machine Learning**
+<p align="center"><strong>Python · SQL · Excel · Applied Machine Learning</strong></p>
 
-I build decision tools for operations teams. My work starts with a question someone has to answer on a shift, such as which receipt to check or how many rentals to plan for.
+I’m Mohd Sahib Raza. I build reports and review tools for operations teams. My starting point is usually a number that looks right until you check the records underneath it.
 
 [LinkedIn](https://www.linkedin.com/in/mohdsahibraza/) · [Email me](mailto:mohdsahibraza8@gmail.com) · Dehradun, India · B.Tech AI & ML, class of 2027
 
-## Healthcare & finance
+## 01 / Healthcare & finance
 
 | Project | What I found |
 | --- | --- |
@@ -15,7 +15,7 @@ I build decision tools for operations teams. My work starts with a question some
 | [Payment reconciliation](https://github.com/sahibturk/payment-settlement-reconciliation) | A SQL audit caught 20 missing gateway entries even though the simulated cash totals for those orders matched. |
 | [Insurance claims](https://github.com/sahibturk/insurance-claims-frequency) | The model estimated 261 claims in a held-out district that recorded 326. |
 
-## Mobility
+## 02 / Mobility
 
 | Question | Evidence from public data |
 | --- | --- |
@@ -23,7 +23,7 @@ I build decision tools for operations teams. My work starts with a question some
 | [Which receipts need a second look?](https://github.com/sahibturk/taxi-fare-audit) | A 12-case review queue with receipt checks before escalation. |
 | [When should we keep the simpler forecast?](https://github.com/sahibturk/bike-rental-demand-forecasting) | The forest lowered average error by 9.2%, but the median was better in the evening. |
 
-## How I work
+## 03 / How I work
 
 I reconcile source totals in SQL, test models against a simple baseline and check where the model fails. I build review screens so the person responsible can inspect exceptions and record a decision.
 
