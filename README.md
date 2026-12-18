@@ -6,7 +6,16 @@ I build decision tools for operations teams. My work starts with a question some
 
 [LinkedIn](https://www.linkedin.com/in/mohdsahibraza/) · [Email me](mailto:mohdsahibraza8@gmail.com) · Dehradun, India · B.Tech AI & ML, class of 2027
 
-## Selected work
+## Healthcare & finance
+
+| Project | What I found |
+| --- | --- |
+| [Hospital bed flow](https://github.com/sahibturk/hospital-bed-flow-simulator) | 100 paired simulations compared extra beds with faster turnover. |
+| [Healthcare utilization](https://github.com/sahibturk/healthcare-utilization-audit) | Lower error in four regions still masked a miss of nearly 690 visits in the West sample. |
+| [Payment reconciliation](https://github.com/sahibturk/payment-settlement-reconciliation) | A SQL audit caught 20 missing gateway entries even though the simulated cash totals for those orders matched. |
+| [Insurance claims](https://github.com/sahibturk/insurance-claims-frequency) | The model estimated 261 claims in a held-out district that recorded 326. |
+
+## Mobility
 
 | Question | Evidence from public data |
 | --- | --- |
