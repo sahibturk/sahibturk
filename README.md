@@ -4,7 +4,7 @@
 
 I’m Mohd Sahib Raza. I build reports and review tools for operations teams. My starting point is usually a number that looks right until you check the records underneath it.
 
-[LinkedIn](https://www.linkedin.com/in/mohdsahibraza/) · [Email me](mailto:mohdsahibraza8@gmail.com) · Dehradun, India · B.Tech AI & ML, class of 2027
+[Portfolio](https://sahibturk.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohdsahibraza/) · [Email me](mailto:mohdsahibraza8@gmail.com) · Dehradun, India · B.Tech AI & ML, class of 2027
 
 ## 01 / Healthcare & finance
 
