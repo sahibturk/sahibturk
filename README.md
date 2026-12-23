@@ -21,9 +21,18 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 ### Business tools · Sample data
 
+- [Support SLA audit](https://github.com/sahibturk/support-sla-audit) — A ticket stayed open for 64½ hours, but only 90 minutes counted toward its deadline.
+- [Stock transfer planner](https://github.com/sahibturk/expiry-transfer-planner) — The planner reserved local demand before selecting 70 units for transfer in expiry order.
+
 - [Invoice review](https://github.com/sahibturk/invoice-document-review) — Two copies of the same invoice passed the arithmetic check. The duplicate check flagged both.
 - [Collection priorities](https://github.com/sahibturk/invoice-collection-priority) — A ₹2,000 balance overdue by 90 days outranked ₹20,000 overdue by four days when I weighted balances by days late.
 - [Marketing attribution](https://github.com/sahibturk/marketing-attribution-audit) — The same orders gave one campaign ₹1.78 per rupee spent under last-click attribution and zero under first-click attribution.
+
+### Sales, logistics & retention
+
+[Retail sales in Excel](https://github.com/sahibturk/NexaCommerce-Analytics) · [Café sales](https://github.com/sahibturk/cafe-sales-analysis-business-insights) · [Delivery delays](https://github.com/sahibturk/Supply-Chain-Delivery-Analytics) · [Customer churn](https://github.com/sahibturk/telecom-customer-churn-prediction)
+
+[Explore all 16 case studies ↗](https://sahibturk.vercel.app/#work)
 
 ## 02　/　About
 
