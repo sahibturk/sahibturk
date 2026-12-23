@@ -1,30 +1,36 @@
-![Mohd Sahib Raza • Data Analyst • Healthcare, Finance and Operations](garden-header.svg)
+[![Hi, I’m Sahib. Data analyst. Healthcare, finance and operations.](sahib-portfolio.svg)](https://sahibturk.vercel.app/)
 
-<p align="center"><strong>Python · SQL · Excel · Applied Machine Learning</strong></p>
+<p align="center"><a href="https://sahibturk.vercel.app/"><b>Explore my work ↗</b></a>　·　<a href="https://www.linkedin.com/in/mohdsahibraza/">LinkedIn</a>　·　<a href="mailto:mohdsahibraza8@gmail.com">Email me</a></p>
 
-I’m Mohd Sahib Raza. I build reports and review tools for operations teams. My starting point is usually a number that looks right until you check the records underneath it.
+I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tools that help teams find missing payments, check invoices and decide which cases need a closer look.
 
-[Portfolio](https://sahibturk.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohdsahibraza/) · [Email me](mailto:mohdsahibraza8@gmail.com) · Dehradun, India · B.Tech AI & ML, class of 2027
+## 01　/　Project gallery
 
-## 01 / Healthcare & finance
+**How can a payment look correct when a record is missing?** In my [SQL reconciliation project](https://github.com/sahibturk/payment-settlement-reconciliation), 20 of 10,000 simulated orders matched the bank amount but had no matching gateway record. I checked each order against both sources and built a queue for reviewing exceptions.
 
-| Project | What I found |
+### Healthcare, finance & operations
+
+| Project | Question I investigated |
 | --- | --- |
-| [Hospital bed flow](https://github.com/sahibturk/hospital-bed-flow-simulator) | 100 paired simulations compared extra beds with faster turnover. |
-| [Healthcare utilization](https://github.com/sahibturk/healthcare-utilization-audit) | Lower error in four regions still masked a miss of nearly 690 visits in the West sample. |
-| [Payment reconciliation](https://github.com/sahibturk/payment-settlement-reconciliation) | A SQL audit caught 20 missing gateway entries even though the simulated cash totals for those orders matched. |
-| [Insurance claims](https://github.com/sahibturk/insurance-claims-frequency) | The model estimated 261 claims in a held-out district that recorded 326. |
+| [Hospital capacity](https://github.com/sahibturk/hospital-bed-flow-simulator) | Would adding beds or shortening turnaround time help more? I compared both in 100 paired simulations. |
+| [Care visits](https://github.com/sahibturk/healthcare-utilization-audit) | Where did the model fall short? It underestimated visits in the West sample by nearly 690. |
+| [Insurance claims](https://github.com/sahibturk/insurance-claims-frequency) | How well did the model travel to a new district? It predicted 261 claims where 326 were recorded. |
+| [Bike rentals](https://github.com/sahibturk/bike-rental-demand-forecasting) | When should we keep the simpler forecast? The forest cut overall error by 9.2%, but the median won in the evening. |
+| [Trip duration](https://github.com/sahibturk/taxi-trip-duration-analysis) | Which trips ran long for the distance travelled? I checked 1,369 held-out trips. |
+| [Taxi fares](https://github.com/sahibturk/taxi-fare-audit) | Which receipts need a second look? I built a 12-case review queue. |
 
-## 02 / Mobility
+### Business tools · Sample data
 
-| Question | Evidence from public data |
-| --- | --- |
-| [Which trips ran long?](https://github.com/sahibturk/taxi-trip-duration-analysis) | A retrospective audit of 1,369 held-out trips using recorded distance. |
-| [Which receipts need a second look?](https://github.com/sahibturk/taxi-fare-audit) | A 12-case review queue with receipt checks before escalation. |
-| [When should we keep the simpler forecast?](https://github.com/sahibturk/bike-rental-demand-forecasting) | The forest lowered average error by 9.2%, but the median was better in the evening. |
+- [Invoice review](https://github.com/sahibturk/invoice-document-review) — Two copies of the same invoice passed the arithmetic check. The duplicate check flagged both.
+- [Collection priorities](https://github.com/sahibturk/invoice-collection-priority) — A ₹2,000 balance overdue by 90 days outranked ₹20,000 overdue by four days when I weighted balances by days late.
+- [Marketing attribution](https://github.com/sahibturk/marketing-attribution-audit) — The same orders gave one campaign ₹1.78 per rupee spent under last-click attribution and zero under first-click attribution.
 
-## 03 / How I work
+## 02　/　About
 
-I reconcile source totals in SQL, test models against a simple baseline and check where the model fails. I build review screens so the person responsible can inspect exceptions and record a decision.
+I’m completing my B.Tech in AI & ML at JB Institute of Technology, Dehradun, in 2027. I use SQL to reconcile records, Python to test forecasts and Excel to build reports. My portfolio studies use public or simulated data.
 
-**Available for** data analyst roles and freelance projects in reporting automation, demand planning and operational audits. [Tell me which report takes up your Monday morning.](mailto:mohdsahibraza8@gmail.com)
+## 03　/　Work with me
+
+I’m open to data analyst roles and freelance work in reporting automation, payment reconciliation and demand planning.
+
+[Email me about a project ↗](mailto:mohdsahibraza8@gmail.com) · [See my portfolio ↗](https://sahibturk.vercel.app/)
