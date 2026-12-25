@@ -36,7 +36,7 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 [Retail sales in Excel](https://github.com/sahibturk/NexaCommerce-Analytics) · [Café sales](https://github.com/sahibturk/cafe-sales-analysis-business-insights) · [Delivery delays](https://github.com/sahibturk/Supply-Chain-Delivery-Analytics) · [Customer churn](https://github.com/sahibturk/telecom-customer-churn-prediction)
 
-[Explore all 16 case studies ↗](https://sahibturk.vercel.app/#work)
+[Explore all 17 case studies ↗](https://sahibturk.vercel.app/#work)
 
 ## 02　/　About
 
