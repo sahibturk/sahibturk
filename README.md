@@ -8,6 +8,10 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 **How can a payment look correct when a record is missing?** In my [SQL reconciliation project](https://github.com/sahibturk/payment-settlement-reconciliation), 20 of 10,000 simulated orders matched the bank amount but had no matching gateway record. I checked each order against both sources and built a queue for reviewing exceptions.
 
+### Water utilities
+
+- [Water balance reconciliation](https://github.com/sahibturk/water-balance-reconciliation-engine) — Screened seven synthetic zone-month balances; two warranted field investigation, while uncertain or inconsistent balances were routed to data checks. Python, CSV, HTML; 12 automated tests.
+
 ### Healthcare, finance & operations
 
 | Project | Question I investigated |
