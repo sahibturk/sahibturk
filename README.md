@@ -8,7 +8,9 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 **How can a payment look correct when a record is missing?** In my [SQL reconciliation project](https://github.com/sahibturk/payment-settlement-reconciliation), 20 of 10,000 simulated orders matched the bank amount but had no matching gateway record. I checked each order against both sources and built a queue for reviewing exceptions.
 
-### Water utilities
+### Manufacturing & water utilities
+
+- [Garment rework audit](https://github.com/sahibturk/Garment-Rework-Queue-Auditor) — Matched repeat inspections to 12 synthetic pieces and identified three open repairs, one missing inspection and two invalid histories.
 
 - [Water balance reconciliation](https://github.com/sahibturk/water-balance-reconciliation-engine) — Screened seven synthetic zone-month balances; two warranted field investigation, while uncertain or inconsistent balances were routed to data checks. Python, CSV, HTML; 12 automated tests.
 
@@ -36,7 +38,7 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 [Retail sales in Excel](https://github.com/sahibturk/NexaCommerce-Analytics) · [Café sales](https://github.com/sahibturk/cafe-sales-analysis-business-insights) · [Delivery delays](https://github.com/sahibturk/Supply-Chain-Delivery-Analytics) · [Customer churn](https://github.com/sahibturk/telecom-customer-churn-prediction)
 
-[Explore all 17 case studies ↗](https://sahibturk.vercel.app/#work)
+[Explore all 18 case studies ↗](https://sahibturk.vercel.app/#work)
 
 ## 02　/　About
 
