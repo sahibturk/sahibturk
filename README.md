@@ -19,6 +19,8 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 ### Healthcare, finance & operations
 
+- [Cashless Authorization Evidence Auditor](https://github.com/sahibturk/cashless-authorization-evidence-auditor) — Reconciled ten synthetic requests and separated two late insurer decisions from two timely decisions with delayed hospital acknowledgements.
+
 | Project | Question I investigated |
 | --- | --- |
 | [Hospital capacity](https://github.com/sahibturk/hospital-bed-flow-simulator) | Would adding beds or shortening turnaround time help more? I compared both in 100 paired simulations. |
@@ -41,7 +43,7 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 [Retail sales in Excel](https://github.com/sahibturk/NexaCommerce-Analytics) · [Café sales](https://github.com/sahibturk/cafe-sales-analysis-business-insights) · [Delivery delays](https://github.com/sahibturk/Supply-Chain-Delivery-Analytics) · [Customer churn](https://github.com/sahibturk/telecom-customer-churn-prediction)
 
-[Explore all 20 case studies ↗](https://sahibturk.vercel.app/#work)
+[Explore all 21 case studies ↗](https://sahibturk.vercel.app/#work)
 
 ## 02　/　About
 
