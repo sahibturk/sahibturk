@@ -10,6 +10,8 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 ### Infrastructure & manufacturing
 
+- [Construction Notice Evidence Audit](https://github.com/sahibturk/construction-notice-audit) — Checked delivery evidence for five synthetic changes and identified 20,000 cost units beyond recorded approvals.
+
 - [Rail Placement Evidence Audit](https://github.com/sahibturk/rail-placement-evidence-audit) — Compared movement and placement times for four synthetic rake visits. Two lacked consistent evidence and one showed a charge difference.
 - [Telecom backup power](https://github.com/sahibturk/telecom-backup-power-audit) — Replaying two interruptions with partial recharge revealed a 45-minute battery gap in a synthetic site example.
 
@@ -43,7 +45,7 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 [Retail sales in Excel](https://github.com/sahibturk/NexaCommerce-Analytics) · [Café sales](https://github.com/sahibturk/cafe-sales-analysis-business-insights) · [Delivery delays](https://github.com/sahibturk/Supply-Chain-Delivery-Analytics) · [Customer churn](https://github.com/sahibturk/telecom-customer-churn-prediction)
 
-[Explore all 21 case studies ↗](https://sahibturk.vercel.app/#work)
+[Explore all 22 case studies ↗](https://sahibturk.vercel.app/#work)
 
 ## 02　/　About
 
