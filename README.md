@@ -10,6 +10,9 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 ### Infrastructure & manufacturing
 
+- [Solar Handover Serial Reconciliation](https://github.com/sahibturk/solar-handover-serial-reconciliation) — Compared plans, installations and warranty records. Six of seven synthetic module positions needed review.
+- [Food Label Revision Audit](https://github.com/sahibturk/food-label-revision-audit) — Checked artwork on each packing date and flagged lots covering 2,300 of 3,000 synthetic units.
+
 - [Construction Notice Evidence Audit](https://github.com/sahibturk/construction-notice-audit) — Checked delivery evidence for five synthetic changes and identified 20,000 cost units beyond recorded approvals.
 
 - [Rail Placement Evidence Audit](https://github.com/sahibturk/rail-placement-evidence-audit) — Compared movement and placement times for four synthetic rake visits. Two lacked consistent evidence and one showed a charge difference.
@@ -45,7 +48,7 @@ I’m **Mohd Sahib Raza**, a data analyst based in Dehradun, India. I build tool
 
 [Retail sales in Excel](https://github.com/sahibturk/NexaCommerce-Analytics) · [Café sales](https://github.com/sahibturk/cafe-sales-analysis-business-insights) · [Delivery delays](https://github.com/sahibturk/Supply-Chain-Delivery-Analytics) · [Customer churn](https://github.com/sahibturk/telecom-customer-churn-prediction)
 
-[Explore all 22 case studies ↗](https://sahibturk.vercel.app/#work)
+[Explore all 24 case studies ↗](https://sahibturk.vercel.app/#work)
 
 ## 02　/　About
 
